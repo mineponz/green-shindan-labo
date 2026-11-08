@@ -1,0 +1,245 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GuideArticleHeader from '../../components/GuideArticleHeader.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
+import BackToDiagnosis from '../../components/BackToDiagnosis.astro';
+import TableScroll from '../../components/TableScroll.astro';
+import { findGuide } from '../../lib/guides.ts';
+import { PLANTS } from '../../lib/plants.ts';
+
+const guide = findGuide('winter-slowdown')!;
+
+/**
+ * 早見表の「冬の様子と気をつけどころ」。植物の slug → 一言。
+ * 内容は既存の植物ページ（/plants/<slug>/）に書いてある範囲だけ。新しい数値・断定は足さない。
+ * ここに無い slug（将来種が増えたとき）は FALLBACK_NOTE で表示する。
+ * 植物名・リンク・並び順・種数は plants.ts から描き、手書きしない。
+ */
+const WINTER_NOTES: Record<string, string> = {
+  pachira: '冬は生長が止まるので、水をぐっと減らします。窓ぎわに置きっぱなしだと、夜の冷えで葉を落とすことがあります',
+  monstera: '冬は生長が止まるので、乾いてから2〜3日おいてからで十分です。窓からは少し離しておくのが無難です',
+  sansevieria: '冬はほぼ断水でも越冬します。水を足して元気づけようとしないほうがよさそうです。窓ぎわの置きっぱなしは避けます',
+  pothos: '冬は生長が止まるので、水は控えめに。乾いてから数日おいてからにします',
+  gajumaru: '冬に葉を落とすことがあります。植物ページでは、幹がしっかりしていれば春にまた芽吹くと書いています',
+  'areca-palm': '冬は生長がゆるむので、水はぐっと控えめに。窓ぎわだと夜に冷えて、葉先が傷むことがあります',
+  peperomia: '冬は生長がゆるむので、水ははっきり減らします。夜の窓ぎわは想像よりずっと冷えます',
+  tillandsia: '冬は窓ぎわの冷え込みに注意が要る種類です',
+};
+const FALLBACK_NOTE = '冬は生長がゆっくりになります。水は控えめにして、窓ぎわの夜の冷えに気をつけてください';
+---
+
+<BaseLayout
+  title={guide.navLabel}
+  description={guide.description}
+  breadcrumb={[{ label: 'ガイド記事', href: '/guides/' }]}
+  ogImagePath="/og/guide-winter-slowdown.jpg"
+>
+  <GuideArticleHeader guide={guide} />
+
+  <h2>冬の観葉植物は「休眠」というより「ひと休み」</h2>
+  <p>
+    冬になって新芽が出なくなると、「うちの子、弱ってるのかな」と不安になりますよね。
+    でも、アメリカの大手の観葉植物生産者Costa Farmsの園芸家は、室内の観葉植物は多くの人が思っているような休眠はしない、と話しています。
+    その代わりに、冬の環境、つまり暖房の乾いた空気や光の少なさに反応して、エネルギーを節約しているのだそうです。
+    光が減ると、新しい生長にブレーキをかける植物もあります。
+    なので私は「休眠」と言い切るより、「生長をゆっくりにして、ひと休みしている」くらいに考えるのがしっくりきています。
+  </p>
+  <p>
+    アメリカのノースカロライナ州立大学（NC State Extension）の園芸の案内にも、冬は生長がかなり遅くなり、そのぶん水を吸う量も減ると書かれています。
+    だから、新芽が出ないことだけを見て「弱っている」と決めなくていいと私は思います。
+    この記事ではそのまま見守っていいサインと、手を打ったほうがいいサインの線引きを書きます。
+    症状ごとの詳しい原因はそれぞれの記事にあるので、リンクを置いておきます。
+  </p>
+
+  <h2>様子を見ていいサイン</h2>
+  <p>
+    次のようなものは冬にはよくあることです。私なら、ここまでは慌てずに見守ります。
+  </p>
+  <ul>
+    <li>新しい葉が出なかったり伸びなかったりしても、ひと休みの時期なので、それ自体は心配しすぎなくていいと思います。</li>
+    <li>
+      植物は古い葉を落として新しい葉に切り替えていくので、下の古い葉が1〜2枚ずつゆっくり黄色くなって落ちるのは、下から順ならふつうは世代交代です。
+      見分け方は<a href="/guides/leaf-problems/">葉の症状から原因を見分ける</a>に書いています。
+    </li>
+    <li>
+      環境が変わると葉を落とす植物があるので、置き場所を変えたあとの落葉もよくあることです。
+      このサイトの{PLANTS.length}種では<a href="/plants/gajumaru/">{PLANTS.find((p) => p.slug === 'gajumaru')?.name ?? 'ガジュマル'}</a>が代表で、買ってきた直後や置き場所を移した直後の落葉が定番です。
+    </li>
+    <li>
+      幹や茎が硬いままなら、まずは様子を見る、という目安がよく言われます。
+      <a href="/guides/temperature-swings/">寒暖差が激しい時期の守り方</a>にも同じ趣旨のことを書きました。
+    </li>
+  </ul>
+  <p>
+    落ち着ける場所をひとつ決めて、しばらく動かさずに見るのがいいと私は思っています。
+  </p>
+
+  <h2>手を打ったほうがいいサイン</h2>
+  <p>
+    反対に、次のサインが出ているときは、様子見だけで済ませないほうがよさそうです。
+    アメリカのUniversity of Maryland Extensionは、冬の観葉植物のトラブルでいちばん多いのは水のやりすぎだと説明しています。
+    下の葉や内側の葉がしおれたり黄色くなったりするのが、水のやりすぎの主なサインだそうです。
+    光が足りないときは、光を求めて茎がひょろひょろ伸びる、とも書かれています。
+  </p>
+  <TableScroll label="冬に手を打ったほうがいいサインと見てほしい記事">
+    <table class="slow-table">
+      <thead>
+        <tr>
+          <th scope="col">サイン</th>
+          <th scope="col">疑われること</th>
+          <th scope="col">見てほしい記事</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">土がいつまでも湿っている／下や内側の葉がしおれる・黄色くなる／株元や茎がぶよっと柔らかい</th>
+          <td>水のやりすぎ・根腐れ</td>
+          <td><a href="/guides/root-rot/">観葉植物の根腐れガイド</a></td>
+        </tr>
+        <tr>
+          <th scope="row">窓ガラスに触れていた葉や、窓ぎわの葉だけが傷む</th>
+          <td>寒さ</td>
+          <td>
+            <a href="/guides/window-cold/">冬の窓ぎわの冷え対策</a>、
+            <a href="/guides/bring-indoors/">秋の取り込みのタイミングと手順</a>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">茎がひょろひょろ間のびして、葉が小さい</th>
+          <td>光不足</td>
+          <td>
+            <a href="/guides/window-direction/">窓の向き別の置き場所</a>、
+            <a href="/guides/grow-light/">植物育成ライトの選び方</a>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">葉先が茶色くカリカリになる</th>
+          <td>乾燥</td>
+          <td>
+            <a href="/guides/winter-humidity/">冬の乾燥と部屋の加湿のしかた</a>、
+            <a href="/guides/leaf-problems/">葉の症状から原因を見分ける</a>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row">葉に白いかすれ、べたつきがある</th>
+          <td>虫</td>
+          <td><a href="/guides/pest-control/">観葉植物の虫対策ガイド</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </TableScroll>
+  <p>
+    買ってきてすぐに葉が落ちたときは、<a href="/guides/winter-buying/">冬に観葉植物を買うときの注意</a>も見てみてください。
+  </p>
+
+  <h2>冬に「元気づけよう」としてやりがちなこと</h2>
+  <p>
+    新芽が出ないと、何かしてあげたくなりますよね。私もその気持ちはよくわかります。
+    でも、冬に「元気づけよう」としてやることは、裏目に出やすいものが多いと思います。
+  </p>
+  <ul>
+    <li>
+      水を増やしたくなりますが、Costa Farmsは生長がゆっくりなのを「水が足りない」と取り違えないよう呼びかけていて、水のやりすぎがいちばん枯れる原因だとも話しています。
+      冬の水やりは、土の表面が乾いてから2〜3日待つくらいを、暖かい時間帯に。
+      くわしくは<a href="/guides/watering/">観葉植物の水やりの頻度と量</a>と<a href="/guides/seasonal-care/">観葉植物の夏越し・冬越しガイド</a>です。
+    </li>
+    <li>
+      肥料を足すことについては、UVM Extensionが新しい根や芽が出ていない植物に肥料は要らず、新しい生長が見えたら再開する、と書いています。
+      NC State Extensionも、冬に肥料はふつう要らないとしています。
+      このサイトでは、秋は10月ごろが最後で、春は新芽が動き出してから、と考えています。
+      <a href="/guides/fertilizer/">観葉植物の肥料ガイド</a>も見てみてください。
+    </li>
+    <li>
+      植え替えは真冬を避けて、生長期の5〜9月ごろまで待ちます。
+      <a href="/guides/repotting/">観葉植物の植え替えのタイミングとやり方</a>にまとめています。
+    </li>
+    <li>
+      置き場所については、環境が変わるたびに葉を落とす植物もあるので、私なら落ち着く場所を決めたら、あまり動かさないようにします。
+    </li>
+  </ul>
+
+  <h2>時期で変わること</h2>
+  <p>
+    同じ冬でも、時期によって見るところが少し変わります。
+  </p>
+  <p>
+    <strong>11月なら：</strong>部屋に取り込んだ直後や、暖房を入れはじめたころです。
+    環境が変わったせいで葉を落とすことがあります。
+    取り込みのことは<a href="/guides/bring-indoors/">秋の取り込みのタイミングと手順</a>、
+    寒暖差については<a href="/guides/temperature-swings/">寒暖差が激しい時期の守り方</a>が参考になります。
+  </p>
+  <p>
+    <strong>12〜2月なら：</strong>いちばん生長がゆっくりな時期です。
+    水はさらに控えめにして、様子見の期間と割り切ってしまうのがいいと私は思います。
+    夜の窓ぎわが気になるときは、<a href="/guides/window-cold/">冬の窓ぎわの冷え対策</a>を読んでみてください。
+  </p>
+  <p>
+    <strong>3月なら：</strong>新芽が動いてきたら、肥料や植え替えの準備を考えはじめてよい時期です。
+    ただ、植え替えそのものは5月ごろからです。
+    焦らず、新しい葉が出るのを待ってからでいいと思います。
+  </p>
+
+  <h2>{PLANTS.length}種でみる、冬の様子</h2>
+  <p>
+    このサイトで診断に使っている{PLANTS.length}種について、植物ページに書いてある冬の様子をまとめました。
+    どれも「水は控えめ、窓ぎわの夜の冷えに注意」が基本です。
+    寒さの限界は種類によって違うので、数字は<a href="/guides/bring-indoors/">秋の取り込みのタイミングと手順</a>にある表で見てください。
+  </p>
+  <TableScroll label={`${PLANTS.length}種の冬の様子と気をつけどころの早見表`}>
+    <table class="slow-table">
+      <thead>
+        <tr>
+          <th scope="col">植物</th>
+          <th scope="col">冬に気をつけたいこと</th>
+        </tr>
+      </thead>
+      <tbody>
+        {PLANTS.map((plant) => (
+          <tr>
+            <th scope="row"><a href={`/plants/${plant.slug}/`}>{plant.name}</a></th>
+            <td>{WINTER_NOTES[plant.slug] ?? FALLBACK_NOTE}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </TableScroll>
+
+  <h2>迷ったら診断で</h2>
+  <p>
+    冬の様子はお部屋の明るさや置き場所でだいぶ変わります。
+    <a href="/#diagnosis">4つの質問の診断</a>ではお部屋の日当たりとお世話の手間から
+    合う種類を出せるので、次に迎える一鉢の参考にしてみてください。
+  </p>
+
+  <RelatedGuides currentSlug={guide.slug} />
+
+  <BackToDiagnosis />
+</BaseLayout>
+
+<style>
+  /*
+   * 早見表。ほかのガイドの表と見た目をそろえている。
+   * 和文セルに white-space: nowrap は付けない（SP幅でページごとはみ出す）。
+   */
+  .slow-table {
+    width: 100%;
+    margin-bottom: var(--space-2);
+    border-collapse: collapse;
+    font-size: var(--text-sm);
+    text-align: left;
+  }
+  .slow-table th,
+  .slow-table td {
+    padding: var(--space-1);
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    font-weight: 400;
+  }
+  .slow-table thead th {
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .slow-table tbody th {
+    font-weight: 600;
+  }
+</style>

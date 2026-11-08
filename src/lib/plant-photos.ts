@@ -57,6 +57,9 @@ import christmasPlantsPhoto from '../assets/photos/christmas-plants.jpg';
 import straightGrowthPhoto from '../assets/photos/straight-growth.jpg';
 import starterToolsPhoto from '../assets/photos/starter-tools.jpg';
 import hangingPlantsPhoto from '../assets/photos/hanging-plants.jpg';
+import winterSlowdownPhoto from '../assets/photos/winter-slowdown.jpg';
+import winterBuyingPhoto from '../assets/photos/winter-buying.jpg';
+import windowColdPhoto from '../assets/photos/window-cold.jpg';
 
 export interface Photo {
   src: ImageMetadata;
@@ -244,6 +247,7 @@ export function findPlantPhoto(slug: string): Photo | undefined {
  * - 冬の加湿・クリスマス（2026-10-23追加）＝**それぞれ新規調達した写真**（`winter-humidity.jpg` / `christmas-plants.jpg`）。いずれも原本を4:3に切り出している。出典はCREDITS.md。種名は断定しない。
  * - まっすぐ育てる・最初にそろえる道具（2026-10-26追加）＝**それぞれ新規調達した写真**（`straight-growth.jpg` / `starter-tools.jpg`）。いずれも原本の縦長を4:3に切り出している。出典はCREDITS.md。種名は断定しない。
  * - 吊るして飾る（2026-11-04追加）＝**新規調達した写真**（`hanging-plants.jpg`）。原本が横長（1600×1067・3:2）で4:3に切り出せないためそのまま使っている。出典はCREDITS.md。種名は断定しない。
+ * - 冬の元気がない・冬の買い方・窓ぎわの冷え（2026-11-08追加）＝**それぞれ新規調達した写真**（`winter-slowdown.jpg` / `winter-buying.jpg` / `window-cold.jpg`）。winter-slowdownは原本が3:2（1600×1067）のためそのまま、他2枚は原本の縦長を4:3に切り出している。出典はCREDITS.md。種名は断定しない。
  * alt はどれも「写っているもの」の説明なので、記事が変わってもそのまま使える。
  */
 export const GUIDE_PHOTOS: Record<string, Photo> = {
@@ -371,6 +375,18 @@ export const GUIDE_PHOTOS: Record<string, Photo> = {
   'hanging-plants': {
     src: hangingPlantsPhoto,
     alt: '白い棚のある明るい部屋で、マクラメのハンガーで吊るした素焼き鉢がいくつも並び、つるや葉が垂れている',
+  },
+  'winter-slowdown': {
+    src: winterSlowdownPhoto,
+    alt: '眼鏡をかけたニット姿の人が、丸い葉をつけた鉢植えの葉を間近で確かめている',
+  },
+  'winter-buying': {
+    src: winterBuyingPhoto,
+    alt: '白い壁の前で、冬のコートを着た人が、細長い葉や小さな葉の鉢植えが入った木箱を抱えている',
+  },
+  'window-cold': {
+    src: windowColdPhoto,
+    alt: '夕方の明るい窓の前の窓台に、大きな切れ込みの葉や細かい葉の鉢植えがいくつか並び、手前は暗くなっている',
   },
 };
 

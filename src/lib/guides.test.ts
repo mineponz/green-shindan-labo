@@ -32,7 +32,7 @@ test('GUIDES に形式エラーがない（relatedPlants が実在する植物�
   assert.deepEqual(validateGuides(GUIDES, PLANT_SLUGS), []);
 });
 
-test('GUIDES は決定した38本を過不足なく持つ', () => {
+test('GUIDES は決定した41本を過不足なく持つ', () => {
   assert.deepEqual(
     GUIDES.map((g) => g.slug).sort(),
     [
@@ -72,8 +72,11 @@ test('GUIDES は決定した38本を過不足なく持つ', () => {
       'temperature-swings',
       'travel-watering',
       'watering',
+      'window-cold',
       'window-direction',
+      'winter-buying',
       'winter-humidity',
+      'winter-slowdown',
     ]
   );
 });
@@ -197,10 +200,10 @@ test('latestGuides: 同じpublishedDateは配列順（GUIDESの並び順）で�
   );
 });
 
-test('latestGuides: 実際のGUIDESで新着3本を出すと hanging-plants → straight-growth → starter-tools になる（日付が異なる新着3本の並び）', () => {
+test('latestGuides: 実際のGUIDESで新着3本を出すと winter-slowdown → winter-buying → window-cold になる（同じ公開日2026-11-08の3本は配列順）', () => {
   assert.deepEqual(
     latestGuides(3).map((g) => g.slug),
-    ['hanging-plants', 'straight-growth', 'starter-tools']
+    ['winter-slowdown', 'winter-buying', 'window-cold']
   );
 });
 
