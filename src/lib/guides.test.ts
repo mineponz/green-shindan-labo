@@ -32,15 +32,17 @@ test('GUIDES に形式エラーがない（relatedPlants が実在する植物�
   assert.deepEqual(validateGuides(GUIDES, PLANT_SLUGS), []);
 });
 
-test('GUIDES は決定した41本を過不足なく持つ', () => {
+test('GUIDES は決定した49本を過不足なく持つ', () => {
   assert.deepEqual(
     GUIDES.map((g) => g.slug).sort(),
     [
       'after-purchase',
       'airflow',
+      'bedroom-plants',
       'beginner-mistakes',
       'bring-indoors',
       'christmas-plants',
+      'desk-plants',
       'display-by-plant',
       'display-ideas',
       'entrance-tree',
@@ -48,14 +50,18 @@ test('GUIDES は決定した41本を過不足なく持つ', () => {
       'gift-plants',
       'grow-light',
       'hanging-plants',
+      'heater-placement',
       'hyakkin-plants',
       'hydroculture',
+      'kitchen-bathroom-plants',
+      'large-plants',
       'leaf-cleaning',
       'leaf-problems',
       'long-weekend',
       'low-light-plants',
       'pest-control',
       'pet-safe-plants',
+      'plant-diary',
       'plant-diseases',
       'pot-guide',
       'propagation',
@@ -70,6 +76,7 @@ test('GUIDES は決定した41本を過不足なく持つ', () => {
       'straight-growth',
       'sunbathing',
       'temperature-swings',
+      'thermo-hygrometer',
       'travel-watering',
       'watering',
       'window-cold',
@@ -77,6 +84,7 @@ test('GUIDES は決定した41本を過不足なく持つ', () => {
       'winter-buying',
       'winter-humidity',
       'winter-slowdown',
+      'year-end-cleaning',
     ]
   );
 });
@@ -200,10 +208,10 @@ test('latestGuides: 同じpublishedDateは配列順（GUIDESの並び順）で�
   );
 });
 
-test('latestGuides: 実際のGUIDESで新着3本を出すと winter-slowdown → winter-buying → window-cold になる（同じ公開日2026-11-08の3本は配列順）', () => {
+test('latestGuides: 実際のGUIDESで新着3本を出すと heater-placement → thermo-hygrometer → desk-plants になる（同じ公開日2026-11-30の8本は配列順）', () => {
   assert.deepEqual(
     latestGuides(3).map((g) => g.slug),
-    ['winter-slowdown', 'winter-buying', 'window-cold']
+    ['heater-placement', 'thermo-hygrometer', 'desk-plants']
   );
 });
 

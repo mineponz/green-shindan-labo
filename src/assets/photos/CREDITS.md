@@ -233,3 +233,12 @@
   - `winter-slowdown.jpg`: 眼鏡をかけたニット姿の人が、丸い葉の鉢植えの葉を間近で確かめている（顔が写る）。**構図は切り出していない**（原本が3:2＝1600×1067で、4:3に切り出せないためそのまま）。撮影者: kaboompics（Pexels上の表示は https://kaboompics.com/）。ページ: https://www.pexels.com/photo/woman-with-eyeglasses-looking-at-leaves-6640426/
   - `winter-buying.jpg`: 白い壁の前で、冬のコートを着た人が細長い葉の鉢植えが入った木箱を抱えている（切り出し後は頭部が上端にわずかに写るのみで顔は写らない）。**構図を切り出している**（原本1600×2400の縦長を`sips -c 1200 1600 --cropOffset 1000 0`で4:3=1600×1200に。木箱の植物を主役に残した）。撮影者: Blue Bird（Pexels）。ページ: https://www.pexels.com/photo/woman-carrying-a-box-of-plants-7218686/
   - `window-cold.jpg`: 夕方の明るい窓の前の窓台に、大きな切れ込みの葉の鉢などいくつかの鉢植えが並び、手前は暗い（顔は写らない）。**構図を切り出している**（原本1600×1800を`sips -c 1200 1600 --cropOffset 500 0`で4:3=1600×1200に。窓と鉢が収まる範囲）。撮影者: Alina Vilchenko（Pexels）。ページ: https://www.pexels.com/photo/plants-near-the-window-2114771/
+- 2026-11-30: ガイド記事8本（年末年始向け）用に8枚追加（新規調達・Pexels License・取得日2026-11-30、画像本体を`images.pexels.com`から幅1600pxで取得。切り出しはしていない）。種名は断定せず、`GUIDE_PHOTOS`だけで持つ。
+  - `heater-placement.jpg`: 窓台に置いた細長い葉の鉢植えと、その下の暖房器具。撮影者: Elmārs Toms（Pexels）。ページ: https://www.pexels.com/photo/35163024/
+  - `thermo-hygrometer.jpg`: 白い壁に掛けた、金色の枠の丸いアナログ温湿度計。撮影者: Peter Klauss（Pexels）。ページ: https://www.pexels.com/photo/3726313/
+  - `desk-plants.jpg`: 黒い机のノートパソコンの横に、小さな鉢植えがいくつか並んでいる。撮影者: Jean-Daniel Francoeur（Pexels）。ページ: https://www.pexels.com/photo/4006123/
+  - `bedroom-plants.jpg`: ベッド脇の小さな棚に、丸い葉の小さな鉢植えが置かれている寝室。撮影者: Carlos Montelara（Pexels）。ページ: https://www.pexels.com/photo/5152695/
+  - `year-end-cleaning.jpg`: 鉢植えが並ぶ明るい部屋で、床を掃除している人。撮影者: Annushka Ahuja（Pexels）。ページ: https://www.pexels.com/photo/8055456/
+  - `kitchen-bathroom-plants.jpg`: 夜の窓の前の流し台に、鉢植えがいくつか並んでいる。撮影者: K（Pexels）。ページ: https://www.pexels.com/photo/2796103/
+  - `large-plants.jpg`: 白いソファの横に置いた、白い鉢の背の高いヤシのような植物。撮影者: dada _design（Pexels）。ページ: https://www.pexels.com/photo/12277414/
+  - `plant-diary.jpg`: 土と鉢植えに囲まれて、ノートに書き込んでいる手元。撮影者: Antoni Shkraba（Pexels）。ページ: https://www.pexels.com/photo/7342618/

@@ -60,6 +60,14 @@ import hangingPlantsPhoto from '../assets/photos/hanging-plants.jpg';
 import winterSlowdownPhoto from '../assets/photos/winter-slowdown.jpg';
 import winterBuyingPhoto from '../assets/photos/winter-buying.jpg';
 import windowColdPhoto from '../assets/photos/window-cold.jpg';
+import heaterPlacementPhoto from '../assets/photos/heater-placement.jpg';
+import thermoHygrometerPhoto from '../assets/photos/thermo-hygrometer.jpg';
+import deskPlantsPhoto from '../assets/photos/desk-plants.jpg';
+import bedroomPlantsPhoto from '../assets/photos/bedroom-plants.jpg';
+import yearEndCleaningPhoto from '../assets/photos/year-end-cleaning.jpg';
+import kitchenBathroomPlantsPhoto from '../assets/photos/kitchen-bathroom-plants.jpg';
+import largePlantsPhoto from '../assets/photos/large-plants.jpg';
+import plantDiaryPhoto from '../assets/photos/plant-diary.jpg';
 
 export interface Photo {
   src: ImageMetadata;
@@ -387,6 +395,38 @@ export const GUIDE_PHOTOS: Record<string, Photo> = {
   'window-cold': {
     src: windowColdPhoto,
     alt: '夕方の明るい窓の前の窓台に、大きな切れ込みの葉や細かい葉の鉢植えがいくつか並び、手前は暗くなっている',
+  },
+  'heater-placement': {
+    src: heaterPlacementPhoto,
+    alt: '窓台に置いた細長い葉の鉢植えと、その下の暖房器具',
+  },
+  'thermo-hygrometer': {
+    src: thermoHygrometerPhoto,
+    alt: '白い壁に掛けた、金色の枠の丸いアナログ温湿度計',
+  },
+  'desk-plants': {
+    src: deskPlantsPhoto,
+    alt: '黒い机のノートパソコンの横に、小さな鉢植えがいくつか並んでいる',
+  },
+  'bedroom-plants': {
+    src: bedroomPlantsPhoto,
+    alt: 'ベッド脇の小さな棚に、丸い葉の小さな鉢植えが置かれている寝室',
+  },
+  'year-end-cleaning': {
+    src: yearEndCleaningPhoto,
+    alt: '鉢植えが並ぶ明るい部屋で、床を掃除している人',
+  },
+  'kitchen-bathroom-plants': {
+    src: kitchenBathroomPlantsPhoto,
+    alt: '夜の窓の前の流し台に、鉢植えがいくつか並んでいる',
+  },
+  'large-plants': {
+    src: largePlantsPhoto,
+    alt: '白いソファの横に置いた、白い鉢の背の高いヤシのような植物',
+  },
+  'plant-diary': {
+    src: plantDiaryPhoto,
+    alt: '土と鉢植えに囲まれて、ノートに書き込んでいる手元',
   },
 };
 
