@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GuideArticleHeader from '../../components/GuideArticleHeader.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
+import BackToDiagnosis from '../../components/BackToDiagnosis.astro';
+import { findGuide } from '../../lib/guides.ts';
+import { PLANTS } from '../../lib/plants.ts';
+
+const guide = findGuide('new-year-lucky-plants')!;
+---
+
+<BaseLayout
+  title={guide.navLabel}
+  description={guide.description}
+  breadcrumb={[{ label: 'ガイド記事', href: '/guides/' }]}
+  ogImagePath="/og/guide-new-year-lucky-plants.jpg"
+>
+  <GuideArticleHeader guide={guide} />
+
+  <h2>最初に、口に入れないことだけ</h2>
+  <p>
+    お正月は人の出入りが増えて、飾った鉢に手が届く場面もありそうです。なかには毒のある植物があるので、由来の話の前にお伝えします。
+  </p>
+  <p>
+    とくに福寿草は注意が必要です。<a href="https://www.hokeniryo1.metro.tokyo.lg.jp/shokuhin/dokusou/14.html" rel="noopener" target="_blank">東京都の有毒植物のページ</a>では全草が有毒とされ、食べると死亡することもあると書かれています。
+  </p>
+  <p>
+    ほかの植物も食べるためのものではありません。毒がないと確認できたという意味にはならないので、私なら小さな子どもやペットが口にできない場所に飾ります。もし口にしてしまったときは、様子を見て済ませず、医療機関や動物病院に相談してください。
+  </p>
+
+  <h2>松・竹・梅</h2>
+  <p>
+    <a href="https://parksgreenery.city.osaka.lg.jp/article/pine-bamboo-plum/" rel="noopener" target="_blank">大阪市の松竹梅の解説</a>によると、松は冬でも葉の色が変わらない常緑樹で、健康と長寿の象徴として古くから縁起のよい木とされています。
+  </p>
+  <p>
+    竹は、青々とまっすぐ伸びて生長が早いことが理由だそうです。同じ解説には松竹梅の寄せ植えでは主に竹ではなく笹を使う、ともあります。寄せ植えを見るときに、ちょっと確かめたくなります。
+  </p>
+  <p>
+    梅は寒さにも負けずに花を咲かせて香りも楽しめること、果実が昔から暮らしに関わってきたことが紹介されています。組み合わせのもとは寒い季節の友として三つを描く中国の画題「歳寒三友」で、日本に伝わって慶事や吉祥のしるしになった、という説明です。
+  </p>
+  <p>
+    なお梅の実は<a href="https://www.maff.go.jp/j/syouan/seisaku/foodpoisoning/naturaltoxin/loquat_kernels.html" rel="noopener" target="_blank">農林水産省のページ</a>で、熟していない青梅はそのまま食べるのに適さないとされています。
+  </p>
+
+  <h2>南天：「難を転じる」</h2>
+  <p>
+    南天は「難を転じて福となす」の語呂合わせから縁起ものとして好まれている、と<a href="https://www.pharm.or.jp/herb/lfx-index-YM-200312.htm" rel="noopener" target="_blank">日本薬学会の解説</a>にあります。赤い実がつくと、玄関まわりがぱっと明るく見えそうです。
+  </p>
+  <p>
+    毒性の説明は出典によって幅があります。<a href="https://www.hyponex.co.jp/plantia/25700/" rel="noopener" target="_blank">ハイポネックスの南天の解説</a>では葉や実に微量ながら有毒成分が含まれるとされ、<a href="https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/sacred-bamboo" rel="noopener" target="_blank">米国のASPCA</a>は犬や猫にとって有毒な植物に挙げています。私なら、実や葉が落ちたらすぐに片づけます。
+  </p>
+
+  <h2>千両と万両：実をお金に見立てて</h2>
+  <p>
+    <a href="https://www.env.go.jp/garden/kokyogaien/news/2016/01/12_1.html" rel="noopener" target="_blank">環境省の皇居外苑のページ</a>では、千両と万両の名前は、小さな丸い実がたくさんなる様子を、お金がたくさんたまった様子にたとえたものだと紹介されています。どちらもお正月の切り花や鉢植えに使われる植物だそうです。
+  </p>
+  <p>
+    同じページでは、下がるように実がついているほうがマンリョウとして紹介されています。お店で迷ったら、実のつき方を眺めてみるのもよさそうです。
+  </p>
+
+  <h2>葉牡丹：紅白の葉を花に見立てて</h2>
+  <p>
+    葉牡丹は紅白の葉の色や牡丹の花を思わせる姿から、お正月飾りにも使われる縁起のよい植物と<a href="https://www.hyponex.co.jp/plantia/plantia-14088/" rel="noopener" target="_blank">ハイポネックスの解説</a>で紹介されています。寄せ植えに入っていると、花がなくても華やかに見えると思います。
+  </p>
+
+  <h2>福寿草：春を告げる花</h2>
+  <p>
+    <a href="https://www.pharm.or.jp/flowers/post_12.html" rel="noopener" target="_blank">日本薬学会の解説</a>によると、早春に黄色い花を咲かせることから江戸時代には「福告ぐ草」と呼ばれ、のちにおめでたい「寿」の字に差し替えられて「福寿草」になったそうです。旧暦の正月ごろに咲きはじめることから、「元日草」という別名もあります。
+  </p>
+  <p>
+    同じ解説には正月用に年の瀬の店頭へ出回るのは促成栽培されたものだ、とも書かれています。くり返しになりますが全草が有毒なので、飾る場所には気をつけたいです。ふきのとうと見間違える誤食にも注意が呼びかけられています。
+  </p>
+
+  <h2>選んだあとの育て方は</h2>
+  <p>
+    鉢植えの置き場所や水やり、松の内が過ぎたあとの扱いは<a href="/guides/new-year-plant-care/">お正月の鉢植えの育て方</a>にまとめています。部屋で育てる観葉植物のペットへの配慮は<a href="/guides/pet-safe-plants/">ペットに安全な観葉植物の選び方</a>、贈り物にするときは<a href="/guides/gift-plants/">贈り物にする観葉植物の選び方</a>も見てみてください。
+  </p>
+
+  <h2>迷ったら診断で</h2>
+  <p>
+    お正月が過ぎても部屋に緑を置きたくなったら、<a href="/#diagnosis">4つの質問の診断</a>を試してみてください。お部屋の日当たりとお世話の手間から{PLANTS.length}種のなかで合う種類を出せます。
+  </p>
+
+
+  <RelatedGuides currentSlug={guide.slug} />
+
+  <BackToDiagnosis />
+</BaseLayout>

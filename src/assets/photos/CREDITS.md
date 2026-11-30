@@ -242,3 +242,6 @@
   - `kitchen-bathroom-plants.jpg`: 夜の窓の前の流し台に、鉢植えがいくつか並んでいる。撮影者: K（Pexels）。ページ: https://www.pexels.com/photo/2796103/
   - `large-plants.jpg`: 白いソファの横に置いた、白い鉢の背の高いヤシのような植物。撮影者: dada _design（Pexels）。ページ: https://www.pexels.com/photo/12277414/
   - `plant-diary.jpg`: 土と鉢植えに囲まれて、ノートに書き込んでいる手元。撮影者: Antoni Shkraba（Pexels）。ページ: https://www.pexels.com/photo/7342618/
+- 2026-12-01: ガイド記事2本（正月向け）用に2枚追加（新規調達・Pexels License・取得日2026-12-01、画像本体を`images.pexels.com`から幅1600pxで取得。切り出しはしていない）。種名は断定せず、`GUIDE_PHOTOS`だけで持つ。
+  - `new-year-lucky-plants.jpg`: 枝先に赤い実がたくさん集まってついた植物の接写。撮影者: Brian Forsyth（Pexels）。ページ: https://www.pexels.com/photo/5960616/
+  - `new-year-plant-care.jpg`: 鉢に植えた、白や紅色の葉が重なる葉牡丹が並んでいる。撮影者: Nguyen Hung（Pexels）。ページ: https://www.pexels.com/photo/4056574/

@@ -60,6 +60,8 @@ import hangingPlantsPhoto from '../assets/photos/hanging-plants.jpg';
 import winterSlowdownPhoto from '../assets/photos/winter-slowdown.jpg';
 import winterBuyingPhoto from '../assets/photos/winter-buying.jpg';
 import windowColdPhoto from '../assets/photos/window-cold.jpg';
+import newYearLuckyPlantsPhoto from '../assets/photos/new-year-lucky-plants.jpg';
+import newYearPlantCarePhoto from '../assets/photos/new-year-plant-care.jpg';
 import heaterPlacementPhoto from '../assets/photos/heater-placement.jpg';
 import thermoHygrometerPhoto from '../assets/photos/thermo-hygrometer.jpg';
 import deskPlantsPhoto from '../assets/photos/desk-plants.jpg';
@@ -427,6 +429,14 @@ export const GUIDE_PHOTOS: Record<string, Photo> = {
   'plant-diary': {
     src: plantDiaryPhoto,
     alt: '土と鉢植えに囲まれて、ノートに書き込んでいる手元',
+  },
+  'new-year-lucky-plants': {
+    src: newYearLuckyPlantsPhoto,
+    alt: '枝先に赤い実がたくさん集まってついた植物の接写',
+  },
+  'new-year-plant-care': {
+    src: newYearPlantCarePhoto,
+    alt: '鉢に植えた、白や紅色の葉が重なる葉牡丹が並んでいる',
   },
 };
 

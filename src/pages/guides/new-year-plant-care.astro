@@ -1,0 +1,92 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GuideArticleHeader from '../../components/GuideArticleHeader.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
+import BackToDiagnosis from '../../components/BackToDiagnosis.astro';
+import { findGuide } from '../../lib/guides.ts';
+import { PLANTS } from '../../lib/plants.ts';
+
+const guide = findGuide('new-year-plant-care')!;
+---
+
+<BaseLayout
+  title={guide.navLabel}
+  description={guide.description}
+  breadcrumb={[{ label: 'ガイド記事', href: '/guides/' }]}
+  ogImagePath="/og/guide-new-year-plant-care.jpg"
+>
+  <GuideArticleHeader guide={guide} />
+
+  <h2>お正月の鉢は、外で育つものが中心</h2>
+  <p>
+    お正月に出回る鉢植えには、ふだん屋外で育てる植物が多くあります。暖かいリビングに置きっぱなしにする観葉植物とは、勝手が違います。
+  </p>
+  <p>
+    飾るために室内へ入れる場合も、私なら暖房の風が当たる場所は避けて、飾り終わったら植物に合う場所へ戻します。何日まで室内に置けるかは植物や鉢の状態で変わりそうなので、買ったお店の案内があればそれを優先してください。
+  </p>
+  <p>
+    毒のある植物もあります。とくに福寿草は全草が有毒です。由来とあわせて<a href="/guides/new-year-lucky-plants/">お正月に飾る縁起のいい植物</a>に書いているので、飾る前に読んでください。
+  </p>
+
+  <h2>葉牡丹</h2>
+  <p>
+    <a href="https://www.hyponex.co.jp/plantia/plantia-14088/" rel="noopener" target="_blank">ハイポネックスの解説</a>では鉢植えも屋外の日当たりのよい場所で育てるとされています。暖かい室内に長く置くと葉の色づきが悪くなることがあるそうです。寒さには強いものの、強い霜や冷え込みで葉が傷むことがあるので、厳しい寒さの日は軒下などで守ります。
+  </p>
+  <p>
+    水やりは土の表面が乾いたらたっぷりで、受け皿の水は捨てます。<a href="https://www.sakataseed.co.jp/special/habotan/howtogrow.html" rel="noopener" target="_blank">サカタのタネの育て方</a>では、葉のあいだに水がたまると腐ることがあるので、株元に与えるとされています。
+  </p>
+  <p>
+    春に花が咲いたあとは、花茎を切り戻すとわき芽が伸びることがあります。そのまま育てて「踊りハボタン」の姿を楽しめる場合もあるそうです。
+  </p>
+
+  <h2>福寿草</h2>
+  <p>
+    <a href="https://www.hyponex.co.jp/plantia/plantia-15851/" rel="noopener" target="_blank">ハイポネックスの解説</a>では鉢植えを室内で育てるなら、できるだけ日光の当たる場所がすすめられています。光が足りないと花が咲かないことがあるそうです。
+  </p>
+  <p>
+    水やりは土の表面が乾きだしたらたっぷりと。花に水がかからないようにします。株分けをするなら、地上部が枯れた9〜10月とされています。葉が見えなくなっても、鉢をすぐに片づけないでおきたいです。
+  </p>
+  <p>
+    土をいじったあとは手を洗い、切った葉や花は子どもやペットが触れないように片づけてください。
+  </p>
+
+  <h2>南天・千両・万両</h2>
+  <p>
+    南天は<a href="https://www.hyponex.co.jp/plantia/25700/" rel="noopener" target="_blank">基本的に屋外向き</a>で、日当たりと風通しがよければ室内でも育てられるとされています。鉢植えは土の表面が乾いたら水を与えます。植え替えは2〜3年に1回ほどが目安で、時期は春か秋です。
+  </p>
+  <p>
+    千両は寒さに少し弱いため、<a href="https://www.hyponex.co.jp/plantia/plantia-15940/" rel="noopener" target="_blank">寒い地域では鉢植えにして冬は室内で管理する</a>ことがすすめられています。お住まいの地域の寒さで置き場所を決めてください。水は土の表面が乾いてからにします。
+  </p>
+  <p>
+    万両は、<a href="https://www.hyponex.co.jp/plantia/plantia-20336/" rel="noopener" target="_blank">冬は寒風を避けられる場所</a>へ移します。鉢植えは土の表面が乾いたら水をたっぷり与えますが、冬は乾きにくいので回数が減ります。植え替えは2〜3年に1回ほどが目安です。
+  </p>
+
+  <h2>松竹梅の寄せ植えは、案内を確かめる</h2>
+  <p>
+    松竹梅の寄せ植えは、ひとつの鉢に性質の違う植物が集まっています。いつ分けるか、そのまま育てられるかは作り方によって違いそうなので、私なら買うときにお店で聞いておきます。
+  </p>
+  <p>
+    鉢に札や説明書がついていれば、正月飾りと一緒に捨てずに残しておくと安心です。
+  </p>
+
+  <h2>松の内が過ぎたら</h2>
+  <p>
+    松の内は<a href="http://www.tokyo-jinjacho.or.jp/qa/shikinomatsuri_gyoji/01/" rel="noopener" target="_blank">東京都神社庁の解説</a>では元日から7日までで、正月飾りを外す日も7日とする地方が多いとされています。いっぽう<a href="https://print.shop.post.japanpost.jp/feature-nenga/article89" rel="noopener" target="_blank">日本郵便の解説</a>では、関西などの一部地域は15日までです。地域やご家庭の習わしに合わせてください。
+  </p>
+  <p>
+    これは飾りを片づける目安で、鉢を室内に置いていられる日数ではありません。生きている鉢は片づけの日を待たずに、様子を見て植物に合う場所へ移してあげたいです。移したあとの水やりは日付ではなく土の乾きで決めます。確かめ方は<a href="/guides/watering/">観葉植物の水やりの頻度と量</a>と同じです。
+  </p>
+  <p>
+    育てるのが難しくなったときの土の扱いは<a href="/guides/soil-disposal/">古い土の捨て方・鉢の片付け方</a>、年末年始に家を空ける場合は<a href="/guides/travel-watering/">留守中の水やり</a>も見てみてください。
+  </p>
+
+  <h2>迷ったら診断で</h2>
+  <p>
+    お正月の鉢をきっかけに部屋の緑も増やしたくなったら、<a href="/#diagnosis">4つの質問の診断</a>を試してみてください。お部屋の日当たりとお世話の手間から{PLANTS.length}種のなかで合う種類を出せます。
+  </p>
+
+
+  <RelatedGuides currentSlug={guide.slug} />
+
+  <BackToDiagnosis />
+</BaseLayout>

@@ -32,7 +32,7 @@ test('GUIDES に形式エラーがない（relatedPlants が実在する植物�
   assert.deepEqual(validateGuides(GUIDES, PLANT_SLUGS), []);
 });
 
-test('GUIDES は決定した49本を過不足なく持つ', () => {
+test('GUIDES は決定した51本を過不足なく持つ', () => {
   assert.deepEqual(
     GUIDES.map((g) => g.slug).sort(),
     [
@@ -59,6 +59,8 @@ test('GUIDES は決定した49本を過不足なく持つ', () => {
       'leaf-problems',
       'long-weekend',
       'low-light-plants',
+      'new-year-lucky-plants',
+      'new-year-plant-care',
       'pest-control',
       'pet-safe-plants',
       'plant-diary',
@@ -208,10 +210,10 @@ test('latestGuides: 同じpublishedDateは配列順（GUIDESの並び順）で�
   );
 });
 
-test('latestGuides: 実際のGUIDESで新着3本を出すと heater-placement → thermo-hygrometer → desk-plants になる（同じ公開日2026-11-30の8本は配列順）', () => {
+test('latestGuides: 実際のGUIDESで新着3本を出すと new-year-lucky-plants → new-year-plant-care → heater-placement になる', () => {
   assert.deepEqual(
     latestGuides(3).map((g) => g.slug),
-    ['heater-placement', 'thermo-hygrometer', 'desk-plants']
+    ['new-year-lucky-plants', 'new-year-plant-care', 'heater-placement']
   );
 });
 
