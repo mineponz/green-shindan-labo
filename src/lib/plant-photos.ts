@@ -68,6 +68,14 @@ import deskPlantsPhoto from '../assets/photos/desk-plants.jpg';
 import bedroomPlantsPhoto from '../assets/photos/bedroom-plants.jpg';
 import yearEndCleaningPhoto from '../assets/photos/year-end-cleaning.jpg';
 import kitchenBathroomPlantsPhoto from '../assets/photos/kitchen-bathroom-plants.jpg';
+import firstPlantPhoto from '../assets/photos/first-plant.jpg';
+import careCalendarPhoto from '../assets/photos/care-calendar.jpg';
+import smallRoomPhoto from '../assets/photos/small-room.jpg';
+import roomMakeoverPhoto from '../assets/photos/room-makeover.jpg';
+import condensationPhoto from '../assets/photos/condensation.jpg';
+import plantNameIdPhoto from '../assets/photos/plant-name-id.jpg';
+import coldWavePhoto from '../assets/photos/cold-wave.jpg';
+import deadOrAlivePhoto from '../assets/photos/dead-or-alive.jpg';
 import largePlantsPhoto from '../assets/photos/large-plants.jpg';
 import plantDiaryPhoto from '../assets/photos/plant-diary.jpg';
 
@@ -437,6 +445,38 @@ export const GUIDE_PHOTOS: Record<string, Photo> = {
   'new-year-plant-care': {
     src: newYearPlantCarePhoto,
     alt: '鉢に植えた、白や紅色の葉が重なる葉牡丹が並んでいる',
+  },
+  'first-plant': {
+    src: firstPlantPhoto,
+    alt: '棚に白や黒の鉢が並ぶ売り場で、鉢をひとつ手に取って見ている人（顔は写らない）',
+  },
+  'care-calendar': {
+    src: careCalendarPhoto,
+    alt: '木のテーブルの上の大きな葉の鉢植えと、卓上カレンダーに手を添えている様子',
+  },
+  'small-room': {
+    src: smallRoomPhoto,
+    alt: '白い壁に掛けた三段の吊り棚に、小さな鉢植えがいくつも並んでいる',
+  },
+  'room-makeover': {
+    src: roomMakeoverPhoto,
+    alt: '段ボール箱が置かれた部屋で、白い机の上に背の高い葉の鉢植えがある',
+  },
+  'condensation': {
+    src: condensationPhoto,
+    alt: '白く曇った窓の前の窓台に、水を入れたびんに挿したつる性の植物が二つ並んでいる',
+  },
+  'plant-name-id': {
+    src: plantNameIdPhoto,
+    alt: '大きな葉の植物をスマートフォンのカメラで撮ろうとしている手元',
+  },
+  'cold-wave': {
+    src: coldWavePhoto,
+    alt: '曇り空の窓の前の窓台に、小さな鉢植えがいくつか並ぶ薄暗い部屋',
+  },
+  'dead-or-alive': {
+    src: deadOrAlivePhoto,
+    alt: '乾いた土と枯れた茎が残る素焼きの鉢を、片手で持ち上げている',
   },
 };
 

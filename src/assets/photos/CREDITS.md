@@ -245,3 +245,12 @@
 - 2026-12-01: ガイド記事2本（正月向け）用に2枚追加（新規調達・Pexels License・取得日2026-12-01、画像本体を`images.pexels.com`から幅1600pxで取得。切り出しはしていない）。種名は断定せず、`GUIDE_PHOTOS`だけで持つ。
   - `new-year-lucky-plants.jpg`: 枝先に赤い実がたくさん集まってついた植物の接写。撮影者: Brian Forsyth（Pexels）。ページ: https://www.pexels.com/photo/5960616/
   - `new-year-plant-care.jpg`: 鉢に植えた、白や紅色の葉が重なる葉牡丹が並んでいる。撮影者: Nguyen Hung（Pexels）。ページ: https://www.pexels.com/photo/4056574/
+- 2026-12-18: ガイド記事8本（1月向け）用に8枚追加（新規調達・Pexels License・取得日2026-12-18、画像本体を`images.pexels.com`から幅1600pxで取得。切り出しはしていない）。種名は断定せず、`GUIDE_PHOTOS`だけで持つ。
+  - `first-plant.jpg`: 棚に白や黒の鉢が並ぶ売り場で、鉢をひとつ手に取って見ている人（顔は写らない）。撮影者: Sasha Kim（Pexels）。ページ: https://www.pexels.com/photo/9412381/
+  - `care-calendar.jpg`: 木のテーブルの上の大きな葉の鉢植えと、卓上カレンダーに手を添えている様子。撮影者: Derya（Pexels）。ページ: https://www.pexels.com/photo/8042344/
+  - `small-room.jpg`: 白い壁に掛けた三段の吊り棚に、小さな鉢植えがいくつも並んでいる。撮影者: Elle-photoart（Pexels）。ページ: https://www.pexels.com/photo/10353042/
+  - `room-makeover.jpg`: 段ボール箱が置かれた部屋で、白い机の上に背の高い葉の鉢植えがある。撮影者: cottonbro studio（Pexels）。ページ: https://www.pexels.com/photo/6612077/
+  - `condensation.jpg`: 白く曇った窓の前の窓台に、水を入れたびんに挿したつる性の植物が二つ並んでいる。撮影者: Thúy Uyên Nguyễn（Pexels）。ページ: https://www.pexels.com/photo/38124875/
+  - `plant-name-id.jpg`: 大きな葉の植物をスマートフォンのカメラで撮ろうとしている手元。撮影者: Los Muertos Crew（Pexels）。ページ: https://www.pexels.com/photo/7616999/
+  - `cold-wave.jpg`: 曇り空の窓の前の窓台に、小さな鉢植えがいくつか並ぶ薄暗い部屋。撮影者: maikeru _ro5（Pexels）。ページ: https://www.pexels.com/photo/41478744/
+  - `dead-or-alive.jpg`: 乾いた土と枯れた茎が残る素焼きの鉢を、片手で持ち上げている。撮影者: Akshar Dave（Pexels）。ページ: https://www.pexels.com/photo/3596650/

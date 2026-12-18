@@ -41,12 +41,17 @@ test('GUIDES は決定した51本を過不足なく持つ', () => {
       'bedroom-plants',
       'beginner-mistakes',
       'bring-indoors',
+      'care-calendar',
       'christmas-plants',
+      'cold-wave',
+      'condensation',
+      'dead-or-alive',
       'desk-plants',
       'display-by-plant',
       'display-ideas',
       'entrance-tree',
       'fertilizer',
+      'first-plant',
       'gift-plants',
       'grow-light',
       'hanging-plants',
@@ -65,13 +70,16 @@ test('GUIDES は決定した51本を過不足なく持つ', () => {
       'pet-safe-plants',
       'plant-diary',
       'plant-diseases',
+      'plant-name-id',
       'pot-guide',
       'propagation',
       'pruning',
       'rainy-days',
       'repotting',
+      'room-makeover',
       'root-rot',
       'seasonal-care',
+      'small-room',
       'soil',
       'soil-disposal',
       'starter-tools',
@@ -210,10 +218,10 @@ test('latestGuides: 同じpublishedDateは配列順（GUIDESの並び順）で�
   );
 });
 
-test('latestGuides: 実際のGUIDESで新着3本を出すと new-year-lucky-plants → new-year-plant-care → heater-placement になる', () => {
+test('latestGuides: 実際のGUIDESで新着3本を出すと first-plant → care-calendar → small-room になる', () => {
   assert.deepEqual(
     latestGuides(3).map((g) => g.slug),
-    ['new-year-lucky-plants', 'new-year-plant-care', 'heater-placement']
+    ['first-plant', 'care-calendar', 'small-room']
   );
 });
 

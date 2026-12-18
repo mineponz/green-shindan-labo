@@ -1,0 +1,222 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GuideArticleHeader from '../../components/GuideArticleHeader.astro';
+import RelatedGuides from '../../components/RelatedGuides.astro';
+import BackToDiagnosis from '../../components/BackToDiagnosis.astro';
+import TableScroll from '../../components/TableScroll.astro';
+import { findGuide } from '../../lib/guides.ts';
+import { PLANTS } from '../../lib/plants.ts';
+
+const guide = findGuide('care-calendar')!;
+---
+
+<BaseLayout
+  title={guide.navLabel}
+  description={guide.description}
+  breadcrumb={[{ label: 'ガイド記事', href: '/guides/' }]}
+  ogImagePath="/og/guide-care-calendar.jpg"
+>
+  <GuideArticleHeader guide={guide} />
+
+  <h2>一年の流れは動く季節と休む季節で考える</h2>
+  <p>
+    観葉植物の世話は、季節によってやることが変わります。
+    細かく覚えようとすると大変なので、私は「動く季節」と「休む季節」の2つに分けて考えています。
+    多くの観葉植物は、おおよそ5〜9月が生長期です。
+    この時期は水も肥料も植え替えも剪定も、植物に体力があるので受け止めてもらいやすいです。
+    反対に冬は生長がゆっくりになるので、手を加えないで待つことが大事になってきます。
+  </p>
+  <p>
+    この記事はそのうえで一年を春・夏・秋・冬に分けて、水やり・置き場所・植え替え・肥料・剪定を並べたものです。
+    やり方の詳しい話は、各節から個別のガイドにつなげています。
+    ここでは「いつ何をするか」と「いつは待つか」の見通しだけを持ってもらえたらと思います。
+    住んでいる地域や部屋の環境で、季節の感覚はずれることもあるので、日付より植物の様子を優先して見てください。
+  </p>
+
+  <h2>春：動き出すのを待ってから少しずつ</h2>
+  <p>
+    暖かくなってきても、慌てず、まずは新しい葉が動き出すのを待ちたいです。
+    水やりは冬のように待つ必要はなくなってきますが、曜日で決めずに土の乾きを見て判断します。
+    確かめ方は<a href="/guides/watering/">観葉植物の水やりの頻度と量</a>にまとめています。
+  </p>
+  <p>
+    肥料は新芽が動いてからでも間に合います。
+    私なら、早めに与えるより、新しい葉が出てきたのを見てから始めたいです。
+    植え替えや剪定は、5〜9月ごろの生長期に入ってからが安心です。
+    冬に気になっていた根詰まりのサインや、伸びすぎた枝は、ここで手を入れます。
+    それぞれ<a href="/guides/repotting/">観葉植物の植え替えのタイミングとやり方</a>と
+    <a href="/guides/pruning/">観葉植物の剪定・切り戻しのタイミングとやり方</a>に書いています。
+  </p>
+  <p>
+    置き場所は冬に部屋の奥へ動かしていたなら、少しずつ明るい場所に戻していきます。
+    いきなり強い日ざしに当てると葉が傷むので、慣らしながらにしたいです。
+    日光浴をさせたいときは<a href="/guides/sunbathing/">観葉植物の日光浴</a>を見てみてください。
+  </p>
+
+  <h2>夏：よく育つぶん水と風に気をつける</h2>
+  <p>
+    夏は生長期の真ん中で、植物がよく動く季節です。
+    そのぶん土が乾くのも早いので、春や秋と同じ感覚でいると水切れさせてしまいます。
+    土の表面が乾いたら、鉢底から流れ出るまでたっぷり。
+    受け皿に溜まった水は、毎回捨てます。
+    ここは季節に関わらず大事なところなので、水やりと受け皿の確認をセットにしておきたいです。
+  </p>
+  <p>
+    置き場所は直射日光を避けて、レースカーテン越しのやわらかい光にします。
+    窓を閉めきった部屋は蒸れやすいので、ときどき空気を動かします。
+    くわしくは<a href="/guides/seasonal-care/">観葉植物の夏越し・冬越しガイド</a>と
+    <a href="/guides/airflow/">風通しのつくり方</a>にあります。
+  </p>
+  <p>
+    肥料は生長期なので与えてもいい時期です。
+    ただ、元気がないときに足すのは逆効果になりがちなので、まず水や光の様子を確かめてから考えます。
+    選び方や与え方は<a href="/guides/fertilizer/">観葉植物の肥料ガイド</a>にまとめました。
+    植え替えと剪定も、夏はまだ適期のうちです。
+    旅行などで家を空けるなら、<a href="/guides/travel-watering/">留守中・旅行中の水やり対策</a>も用意しておきたいです。
+  </p>
+
+  <h2>秋：取り込みと冬に向けた準備</h2>
+  <p>
+    秋にいちばん大きいのは、夏のあいだに屋外へ出していた鉢を部屋へ戻すことです。
+    早いものは9月末ごろから動きはじめて、霜が降りる前までに済ませる、というのが目安です。
+    戻す前の虫の点検なども含めて、<a href="/guides/bring-indoors/">秋の取り込みのタイミングと手順</a>にまとめています。
+  </p>
+  <p>
+    肥料は10月ごろを最後にして、それ以降は足さずに冬へ送り出します。
+    植え替えもおおよそ9月までに済ませておくほうが安心です。
+    だから、植え替えたい鉢があるのに迷っているなら、秋になる前に決めておきたいところです。
+    水やりは気温が下がるにつれて、土が乾くまでの時間が長くなります。
+    夏のペースのまま続けないように、土の様子をよく見てください。
+  </p>
+  <p>
+    寒暖差が大きくなる時期でもあります。
+    守り方は<a href="/guides/temperature-swings/">寒暖差が激しい時期の守り方</a>に書いているので、
+    そちらも読んでみてください。
+  </p>
+
+  <h2>冬：休ませてかまいすぎない</h2>
+  <p>
+    冬は水やりの頻度を落とします。
+    土の表面が乾いてから、さらに2〜3日待ってから水をやる、くらいのひと呼吸を置きたいです。
+    水をやる時間は朝晩の冷え込みを避けて、気温の上がった昼前後が負担が少ないです。
+    置き場所では窓ぎわの夜の冷えと、暖房の風が直接当たることに気をつけます。
+    <a href="/guides/window-cold/">冬の窓ぎわの冷え対策</a>と
+    <a href="/guides/winter-humidity/">冬の乾燥と部屋の加湿のしかた</a>が参考になります。
+  </p>
+  <p>
+    植え替えは12〜2月は避けて、暖かくなってから。
+    肥料も冬は要りません。
+    生長が止まっている時期に与えても使われず、土に残って根を傷める原因になります。
+    剪定も真冬は控えて、枯れた葉を取るくらいにします。
+    「さすがに伸びすぎでは」と思っても、春まで待つほうが安全です。
+  </p>
+  <p>
+    新芽が出ないと不安になりますが、冬はそういう時期でもあります。
+    様子を見ていいサインと手を打ったほうがいいサインは、
+    <a href="/guides/winter-slowdown/">冬に元気がないときの見分け方</a>で線引きしています。
+  </p>
+
+  <h2>季節ごとのやること・待つことの早見表</h2>
+  <p>
+    ここまでの内容を、一枚にまとめました。
+    やることは最初にそろえておきたい基本で、実際の時期はお部屋の様子や植物に合わせてください。
+  </p>
+  <TableScroll label="季節ごとの世話の早見表">
+    <table class="calendar-table">
+      <thead>
+        <tr>
+          <th scope="col">季節</th>
+          <th scope="col">水やり</th>
+          <th scope="col">置き場所</th>
+          <th scope="col">植え替え</th>
+          <th scope="col">肥料</th>
+          <th scope="col">剪定</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">春</th>
+          <td>土の乾きを見て判断</td>
+          <td>明るい場所へ少しずつ戻す</td>
+          <td>生長期に入ってから</td>
+          <td>新芽が動いてから</td>
+          <td>生長期に入ってから</td>
+        </tr>
+        <tr>
+          <th scope="row">夏</th>
+          <td>乾いたらたっぷり、受け皿は空に</td>
+          <td>レース越しの光、風通し</td>
+          <td>適期</td>
+          <td>与えてよい</td>
+          <td>適期</td>
+        </tr>
+        <tr>
+          <th scope="row">秋</th>
+          <td>乾くまでの時間が延びる</td>
+          <td>屋外の鉢を部屋へ戻す</td>
+          <td>おおよそ9月まで</td>
+          <td>10月ごろが最後</td>
+          <td>暖かいうちに</td>
+        </tr>
+        <tr>
+          <th scope="row">冬</th>
+          <td>乾いてから2〜3日待つ</td>
+          <td>窓ぎわの夜の冷えと暖房の風を避ける</td>
+          <td>12〜2月は待つ</td>
+          <td>要らない</td>
+          <td>枯れた葉を取る程度</td>
+        </tr>
+      </tbody>
+    </table>
+  </TableScroll>
+
+  <h2>カレンダー通りにいかなくても大丈夫</h2>
+  <p>
+    ここまで書いてきましたが、カレンダーはあくまで目安です。
+    暖かい部屋と寒い部屋では、同じ1月でも植物の様子が違いますし、
+    植物の種類によっても違います。
+    私なら、日付よりも、新芽が動いているか、土がいつまで湿っているか、のほうを見ます。
+    記録をつけておけば、自分の部屋のカレンダーが少しずつできていきそうです。
+    つけ方は<a href="/guides/plant-diary/">育てた記録のつけ方</a>にまとめました。
+  </p>
+
+  <h2>迷ったら診断で</h2>
+  <p>
+    新しく鉢を迎えたいときは、<a href="/#diagnosis">4つの質問の診断</a>も使ってみてください。
+    お部屋の日当たりとお世話の手間から、{PLANTS.length}種のなかで合う種類を出せます。
+  </p>
+
+  <RelatedGuides currentSlug={guide.slug} />
+
+  <BackToDiagnosis />
+</BaseLayout>
+
+<style>
+  /*
+   * 季節の早見表。季節との相性の表（seasonal-care）と見た目をそろえている
+   * （横罫だけ・囲みの重さを出さない / design.md）。
+   */
+  .calendar-table {
+    width: 100%;
+    margin-bottom: var(--space-2);
+    border-collapse: collapse;
+    font-size: var(--text-sm);
+    text-align: left;
+  }
+  .calendar-table th,
+  .calendar-table td {
+    padding: var(--space-1);
+    border-bottom: 1px solid var(--border);
+    vertical-align: top;
+    font-weight: 400;
+  }
+  .calendar-table thead th {
+    color: var(--muted);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .calendar-table tbody th {
+    white-space: nowrap;
+    font-weight: 600;
+  }
+</style>
